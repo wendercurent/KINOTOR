@@ -14,17 +14,17 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\Kinotor-Setup-0.1.7.exe'
 
 ## Контрольные суммы и VirusTotal
 
-| Файл | SHA-256 | Отчёт |
+| Файл | SHA-256 | VirusTotal |
 |---|---|---|
-| Kinotor-Setup-0.1.7.exe | `355eaa51fdbb2962666ca4eb240a670896b23a13c970ddcb0f54b827bcc4d034` | — |
-| Kinotor-Portable-0.1.7.exe | `413d63f6a8e4cf466c228b8d5e4ca9efc65b996dce3c017b923a1097b8d2bbb9` | — |
-| Kinotor-0.1.7-universal.apk | `f2032cbf925965f41b39bde73e49e948950e37786be27d8085afbd54a1bdfe7b` | — |
-| Kinotor-0.1.7-arm64-v8a.apk | `36be50db141e57400de0c62bce1137c951425eeb4bbd7650f8ea3ef8870392a7` | — |
-| Kinotor-0.1.7-armeabi-v7a.apk | `5811f0e5fcf0203ff102003db5f69919f1b72e9a25d627f1e63fb007f4331b50` | [VirusTotal](https://www.virustotal.com/gui/file/5811f0e5fcf0203ff102003db5f69919f1b72e9a25d627f1e63fb007f4331b50) |
-| Kinotor-0.1.7-x86.apk | `2a7f1b8be167df59b676eca3d7d34498e88cb58db1c8d2ecf525aedb828663c1` | — |
-| Kinotor-0.1.7-x86_64.apk | `6e65660046098863ebcb8b45aa65c399818d367d1048d03b2226952033af3609` | — |
+| Kinotor-Setup-0.1.7.exe | `355eaa51fdbb2962666ca4eb240a670896b23a13c970ddcb0f54b827bcc4d034` | [0/48](https://www.virustotal.com/gui/file/355eaa51fdbb2962666ca4eb240a670896b23a13c970ddcb0f54b827bcc4d034) |
+| Kinotor-Portable-0.1.7.exe | `413d63f6a8e4cf466c228b8d5e4ca9efc65b996dce3c017b923a1097b8d2bbb9` | [0/63](https://www.virustotal.com/gui/file/413d63f6a8e4cf466c228b8d5e4ca9efc65b996dce3c017b923a1097b8d2bbb9) |
+| Kinotor-0.1.7-universal.apk | `f2032cbf925965f41b39bde73e49e948950e37786be27d8085afbd54a1bdfe7b` | [0/63](https://www.virustotal.com/gui/file/f2032cbf925965f41b39bde73e49e948950e37786be27d8085afbd54a1bdfe7b) |
+| Kinotor-0.1.7-arm64-v8a.apk | `36be50db141e57400de0c62bce1137c951425eeb4bbd7650f8ea3ef8870392a7` | [0/65](https://www.virustotal.com/gui/file/36be50db141e57400de0c62bce1137c951425eeb4bbd7650f8ea3ef8870392a7) |
+| Kinotor-0.1.7-armeabi-v7a.apk | `5811f0e5fcf0203ff102003db5f69919f1b72e9a25d627f1e63fb007f4331b50` | [0/65](https://www.virustotal.com/gui/file/5811f0e5fcf0203ff102003db5f69919f1b72e9a25d627f1e63fb007f4331b50) |
+| Kinotor-0.1.7-x86.apk | `2a7f1b8be167df59b676eca3d7d34498e88cb58db1c8d2ecf525aedb828663c1` | [0/52](https://www.virustotal.com/gui/file/2a7f1b8be167df59b676eca3d7d34498e88cb58db1c8d2ecf525aedb828663c1) |
+| Kinotor-0.1.7-x86_64.apk | `6e65660046098863ebcb8b45aa65c399818d367d1048d03b2226952033af3609` | [0/67](https://www.virustotal.com/gui/file/6e65660046098863ebcb8b45aa65c399818d367d1048d03b2226952033af3609) |
 
-Прочерк означает, что отчёт пока не подтверждён. Результаты VirusTotal могут меняться. Если сервис отмечает файл, изучите подробности перед запуском. Совпадение суммы подтверждает, что скачан тот же файл, который опубликован в релизе.
+В отчётах VirusTotal от 17 декабря 2026 года ни один из ответивших движков не отметил файлы как вредоносные. Число после косой черты показывает, сколько движков вернули результат. Часть проверок завершилась по тайм-ауту. Результаты могут измениться. Если сервис отмечает файл, изучите подробности перед запуском. Совпадение суммы подтверждает, что скачан тот же файл, который опубликован в релизе.
 
 ## Подписи
 

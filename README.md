@@ -24,15 +24,15 @@
 
 Нужен **один файл**. Для компьютера подойдёт установщик, для телефона или планшета — универсальный APK. Плеер и TorrServer уже в комплекте. Отдельно устанавливать их или получать ключ для каталога не нужно.
 
-| Скачать | Размер | Когда выбрать |
-|---|---:|---|
-| **[Windows x64 · Установщик](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Setup-0.1.7.exe)** | 190 МиБ | Обычная установка на Windows 10 или 11. |
-| [Windows x64 · Portable](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Portable-0.1.7.exe) | 175 МиБ | Запустите EXE без мастера установки. |
-| **[Android · Универсальный APK](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-universal.apk)** | 101 МиБ | Если не знаете архитектуру устройства, выбирайте этот APK. |
-| [Android · arm64-v8a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-arm64-v8a.apk) | 27 МиБ | Большинство современных телефонов и планшетов. |
-| [Android · armeabi-v7a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-armeabi-v7a.apk) | 28 МиБ | Устройства с 32-битной системой ARM. |
-| [Android · x86](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-x86.apk) | 29 МиБ | 32-битные устройства Intel и эмуляторы. |
-| [Android · x86_64](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-x86_64.apk) | 28 МиБ | 64-битные устройства Intel, AMD и эмуляторы. |
+| Скачать | Размер | Когда выбрать | VirusTotal |
+|---|---:|---|:---:|
+| **[Windows x64 · Установщик](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Setup-0.1.7.exe)** | 190 МиБ | Обычная установка на Windows 10 или 11. | [0/48](https://www.virustotal.com/gui/file/355eaa51fdbb2962666ca4eb240a670896b23a13c970ddcb0f54b827bcc4d034) |
+| [Windows x64 · Portable](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Portable-0.1.7.exe) | 175 МиБ | Запустите EXE без мастера установки. | [0/63](https://www.virustotal.com/gui/file/413d63f6a8e4cf466c228b8d5e4ca9efc65b996dce3c017b923a1097b8d2bbb9) |
+| **[Android · Универсальный APK](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-universal.apk)** | 101 МиБ | Если не знаете архитектуру устройства, выбирайте этот APK. | [0/63](https://www.virustotal.com/gui/file/f2032cbf925965f41b39bde73e49e948950e37786be27d8085afbd54a1bdfe7b) |
+| [Android · arm64-v8a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-arm64-v8a.apk) | 27 МиБ | Большинство современных телефонов и планшетов. | [0/65](https://www.virustotal.com/gui/file/36be50db141e57400de0c62bce1137c951425eeb4bbd7650f8ea3ef8870392a7) |
+| [Android · armeabi-v7a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-armeabi-v7a.apk) | 28 МиБ | Устройства с 32-битной системой ARM. | [0/65](https://www.virustotal.com/gui/file/5811f0e5fcf0203ff102003db5f69919f1b72e9a25d627f1e63fb007f4331b50) |
+| [Android · x86](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-x86.apk) | 29 МиБ | 32-битные устройства Intel и эмуляторы. | [0/52](https://www.virustotal.com/gui/file/2a7f1b8be167df59b676eca3d7d34498e88cb58db1c8d2ecf525aedb828663c1) |
+| [Android · x86_64](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-x86_64.apk) | 28 МиБ | 64-битные устройства Intel, AMD и эмуляторы. | [0/67](https://www.virustotal.com/gui/file/6e65660046098863ebcb8b45aa65c399818d367d1048d03b2226952033af3609) |
 
 Android требует версию 8.0 или новее. Все пять APK предлагают одинаковые функции. Универсальный занимает больше места, поскольку содержит библиотеки сразу для четырёх архитектур. На Windows оставьте свободное место для распаковки приложения и кэша видео.
 
@@ -91,7 +91,9 @@ Android требует версию 8.0 или новее. Все пять APK �
 
 ## Проверка загрузки
 
-Windows-сборки без цифровой подписи. Все APK подписаны одним ключом Kinotor. Сравните SHA-256 своего файла с [контрольными суммами 0.1.7](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt). Инструкция и доступные отчёты VirusTotal собраны в разделе [«Проверка файлов»](SECURITY.md).
+Windows-сборки без цифровой подписи. Все APK подписаны одним ключом Kinotor. Сравните SHA-256 своего файла с [контрольными суммами 0.1.7](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt). [Как проверить файл и подпись APK](SECURITY.md).
+
+В отчётах VirusTotal от 17 декабря 2026 года ни один из ответивших движков не отметил файлы как вредоносные. Число после косой черты показывает, сколько движков вернули результат. Часть проверок завершилась по тайм-ауту. Результаты могут измениться.
 
 ## Обратная связь
 
