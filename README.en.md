@@ -4,20 +4,19 @@
 
 **Your personal media hub for Windows and Android** — movies, TV shows, and anime in one app.
 
-[![Version](https://img.shields.io/badge/version-0.1.7-blue)](https://github.com/wendercurent/KinoTor/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](https://github.com/wendercurent/KinoTor/releases/latest)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/latest)
+[![Windows 10/11 x64 · 0.1.7](https://img.shields.io/badge/Windows%2010%2F11%20x64-0.1.7-0078D6?logo=windows&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7)
+[![Android 8.0+ · 0.1.8](https://img.shields.io/badge/Android%208.0%2B-0.1.8-3DDC84?logo=android&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8)
 [![Status](https://img.shields.io/badge/status-public%20beta-orange)](CHANGELOG.md)
 
-[Download latest release](https://github.com/wendercurent/KinoTor/releases/latest) · [Telegram](https://t.me/kinotorapp) · [Changelog](CHANGELOG.md)
+[Download for Windows](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7) · [Download for Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8) · [Telegram](https://t.me/kinotorapp) · [Changelog](CHANGELOG.md)
 
 </div>
 
 <img src="assets/branding/kinoman.png" align="right" width="92" alt="Kinoman, the Kinotor cat">
 
-## Kinotor 0.1.7
+## Kinotor for Windows and Android
 
-Pick a movie for tonight, save a series for later or follow seasonal anime. Open a title to explore its cast and choose an available source. This is the [first release with Android builds](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7).
+Pick a movie for tonight, save a series for later or follow seasonal anime. Open a title to explore its cast and choose an available source. [Android 0.1.8](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8) fixes torrent search on phones, tablets and Android TV. Install the APK over 0.1.7 to keep your settings and library. Windows stays on [0.1.7](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7).
 
 ## Downloads
 
@@ -27,11 +26,11 @@ Choose **one file**. Start with Setup on Windows or the universal APK on Android
 |---|---:|---|:---:|
 | **[Windows x64 · Setup](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Setup-0.1.7.exe)** | 190 MiB | Recommended for a Windows 10 or 11 PC. | [0/48](https://www.virustotal.com/gui/file/355eaa51fdbb2962666ca4eb240a670896b23a13c970ddcb0f54b827bcc4d034) |
 | [Windows x64 · Portable](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Portable-0.1.7.exe) | 175 MiB | Run the EXE without an installation wizard. | [0/63](https://www.virustotal.com/gui/file/413d63f6a8e4cf466c228b8d5e4ca9efc65b996dce3c017b923a1097b8d2bbb9) |
-| **[Android · Universal APK](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-universal.apk)** | 101 MiB | Choose this if you are unsure which processor you have. | [0/63](https://www.virustotal.com/gui/file/f2032cbf925965f41b39bde73e49e948950e37786be27d8085afbd54a1bdfe7b) |
-| [Android · arm64-v8a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-arm64-v8a.apk) | 27 MiB | Most current Android phones and tablets. | [0/65](https://www.virustotal.com/gui/file/36be50db141e57400de0c62bce1137c951425eeb4bbd7650f8ea3ef8870392a7) |
-| [Android · armeabi-v7a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-armeabi-v7a.apk) | 28 MiB | Devices with a 32-bit ARM system. | [0/65](https://www.virustotal.com/gui/file/5811f0e5fcf0203ff102003db5f69919f1b72e9a25d627f1e63fb007f4331b50) |
-| [Android · x86](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-x86.apk) | 29 MiB | 32-bit Intel devices and emulators. | [0/52](https://www.virustotal.com/gui/file/2a7f1b8be167df59b676eca3d7d34498e88cb58db1c8d2ecf525aedb828663c1) |
-| [Android · x86_64](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-0.1.7-x86_64.apk) | 28 MiB | 64-bit Intel or AMD devices and emulators. | [0/67](https://www.virustotal.com/gui/file/6e65660046098863ebcb8b45aa65c399818d367d1048d03b2226952033af3609) |
+| **[Android · Universal APK](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-universal.apk)** | 101 MiB | Choose this if you are unsure which processor you have. | — |
+| [Android · arm64-v8a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-arm64-v8a.apk) | 27 MiB | Most current Android phones and tablets. | — |
+| [Android · armeabi-v7a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-armeabi-v7a.apk) | 28 MiB | Devices with a 32-bit ARM system. | — |
+| [Android · x86](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-x86.apk) | 29 MiB | 32-bit Intel devices and emulators. | — |
+| [Android · x86_64](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-x86_64.apk) | 28 MiB | 64-bit Intel or AMD devices and emulators. | — |
 
 The five APKs have the same features. The universal build includes all four sets of processor-specific libraries. Leave room for extraction and the playback cache.
 
@@ -51,17 +50,25 @@ Share an invitation code to watch together over the internet with up to ten part
 
 ## Android
 
+### What changed in 0.1.8
+
+- Kinotor now waits for the RuTor index to finish loading and displays matches automatically. Other sources can show results while the index loads. The initial download requires an internet connection.
+- If another TorrServer is using the default port, the built-in server picks a free port. You can keep the other app installed.
+- Results stay visible if a search for an alternate title times out. Kinotor also filters unrelated entries from the EZTV feed.
+
+### First launch
+
 | Home | Movie details | Anime |
 |:---:|:---:|:---:|
 | ![Mobile home](docs/screenshots/android-home.png) | ![Movie and cast](docs/screenshots/android-detail.png) | ![Anime releases](docs/screenshots/android-anime.png) |
 
-Select the phone or automatic layout on first launch. Rotate your device to switch from bottom navigation to a sidebar. Choose an online source or torrent from the title page, or play a local video. The built-in catalog contains 1,363 titles. Posters, live listings and streaming require a network connection. Source, audio and subtitle availability vary.
+Choose the phone or automatic layout on a mobile device. Select Android TV to navigate with a remote. Rotate your device to switch from bottom navigation to a sidebar. Choose an online source or torrent from the title page, or play a local video. The built-in catalog contains 1,363 titles. Posters, live listings and streaming require a network connection. Source, audio and subtitle availability vary.
 
 ## File verification and support
 
-On December 17, 2026, none of the responding VirusTotal engines flagged these files. The denominator counts engines that returned a result. Some scans timed out. Results can change.
+The VirusTotal links in the table cover Windows 0.1.7. See the [verification guide and archived 0.1.7 reports](SECURITY.md). VirusTotal reports for the Android 0.1.8 APKs have not been published yet.
 
-The Windows executables are unsigned. The APKs share a release signing certificate. Compare your download with [SHA-256 checksums](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt) and see [file verification and VirusTotal reports](SECURITY.md).
+The Android APKs share the same signing certificate. SHA-256 checksums are available in the [Android 0.1.8 release notes](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8). The Windows executables are unsigned. Compare them with the [Windows 0.1.7 checksums](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt).
 
 Core features are free. Custom torrent queries and additional profiles on Windows require the full version. Kinotor is a public beta. Include your OS, build and steps to reproduce when [reporting an issue](https://github.com/wendercurent/KINOTOR/issues). Keep tokens and invitations private.
 
