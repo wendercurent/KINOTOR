@@ -6,9 +6,9 @@
 
 Каталог, личная библиотека, онлайн-просмотр, поиск торрентов и совместный просмотр с друзьями.
 
-[Скачать для Windows](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7) · [Скачать для Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8) · [Что нового](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8) · [Руководство](docs/user-guide/getting-started.ru.md) · [English](README.en.md) · [Telegram](https://t.me/kinotorapp)
+[Скачать для Windows](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7) · [Скачать для Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.9) · [Что нового](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.9) · [Руководство](docs/user-guide/getting-started.ru.md) · [English](README.en.md) · [Telegram](https://t.me/kinotorapp)
 
-[![Windows 10/11 x64 · 0.1.7](https://img.shields.io/badge/Windows%2010%2F11%20x64-0.1.7-0078D6?logo=windows&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7) [![Android 8.0+ · 0.1.8](https://img.shields.io/badge/Android%208.0%2B-0.1.8-3DDC84?logo=android&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8) ![Статус](https://img.shields.io/badge/статус-публичная%20бета-orange)
+[![Windows 10/11 x64 · 0.1.7](https://img.shields.io/badge/Windows%2010%2F11%20x64-0.1.7-0078D6?logo=windows&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7) [![Android 8.0+ · 0.1.9](https://img.shields.io/badge/Android%208.0%2B-0.1.9-3DDC84?logo=android&logoColor=white)](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.9) ![Статус](https://img.shields.io/badge/статус-публичная%20бета-orange)
 
 </div>
 
@@ -18,25 +18,25 @@
 
 В Kinotor можно выбрать фильм на вечер, отложить сериал и найти следующую серию аниме. Откройте карточку, чтобы посмотреть описание, актёрский состав и доступные способы просмотра. Если пока выбираете, сохраните несколько вариантов в библиотеке.
 
-**[Kinotor 0.1.8 для Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8)** исправляет поиск торрентов на телефонах, планшетах и Android TV. Установите APK поверх 0.1.7, чтобы сохранить настройки и коллекцию. Для Windows актуальна **[версия 0.1.7](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7)**.
+**[Kinotor 0.1.9 для Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.9)** умеет проверять обновления прямо в приложении. Чтобы перейти с 0.1.8 и сохранить настройки и коллекцию, установите новый APK поверх старого. Для Windows актуальна **[версия 0.1.7](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7)**.
 
 ## Какую версию скачать
 
-Нужен **один файл**. Для компьютера подойдёт установщик, для телефона, планшета или телевизора — универсальный APK. Плеер и TorrServer уже в комплекте. Отдельно устанавливать их или получать ключ для каталога не нужно.
+Скачайте **один файл**. Для Windows выберите установщик. Для большинства современных телефонов подойдёт **arm64-v8a** (27,5 МиБ). Если не знаете архитектуру телефона, планшета или телевизора, выберите **универсальный APK** (100,8 МиБ). Плеер и TorrServer уже в комплекте. Для просмотра каталога личный ключ не нужен.
 
 | Скачать | Размер | Когда выбрать | VirusTotal |
 |---|---:|---|:---:|
 | **[Windows x64 · Установщик](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Setup-0.1.7.exe)** | 190 МиБ | Обычная установка на Windows 10 или 11. | [0/48](https://www.virustotal.com/gui/file/355eaa51fdbb2962666ca4eb240a670896b23a13c970ddcb0f54b827bcc4d034) |
 | [Windows x64 · Portable](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/Kinotor-Portable-0.1.7.exe) | 175 МиБ | Запустите EXE без мастера установки. | [0/63](https://www.virustotal.com/gui/file/413d63f6a8e4cf466c228b8d5e4ca9efc65b996dce3c017b923a1097b8d2bbb9) |
-| **[Android · Универсальный APK](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-universal.apk)** | 101 МиБ | Если не знаете архитектуру устройства, выбирайте этот APK. | — |
-| [Android · arm64-v8a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-arm64-v8a.apk) | 27 МиБ | Большинство современных телефонов и планшетов. | — |
-| [Android · armeabi-v7a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-armeabi-v7a.apk) | 28 МиБ | Устройства с 32-битной системой ARM. | — |
-| [Android · x86](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-x86.apk) | 29 МиБ | 32-битные устройства Intel и эмуляторы. | — |
-| [Android · x86_64](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.8/Kinotor-0.1.8-x86_64.apk) | 28 МиБ | 64-битные устройства Intel, AMD и эмуляторы. | — |
+| **[Android · Универсальный APK](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.9/Kinotor-0.1.9-universal.apk)** | 100,8 МиБ | Если не знаете архитектуру устройства, выбирайте этот APK. | — |
+| [Android · arm64-v8a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.9/Kinotor-0.1.9-arm64-v8a.apk) | 27,5 МиБ | Большинство современных телефонов и планшетов. | — |
+| [Android · armeabi-v7a](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.9/Kinotor-0.1.9-armeabi-v7a.apk) | 28,1 МиБ | Устройства с 32-битной системой ARM. | — |
+| [Android · x86](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.9/Kinotor-0.1.9-x86.apk) | 28,9 МиБ | 32-битные устройства Intel и эмуляторы. | — |
+| [Android · x86_64](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.9/Kinotor-0.1.9-x86_64.apk) | 28,5 МиБ | 64-битные устройства Intel, AMD и эмуляторы. | — |
 
 Android требует версию 8.0 или новее. Все пять APK предлагают одинаковые функции. Универсальный занимает больше места, поскольку содержит библиотеки сразу для четырёх архитектур. На Windows оставьте свободное место для распаковки приложения и кэша видео.
 
-[Первый запуск](docs/user-guide/getting-started.ru.md) · [Частые вопросы](docs/user-guide/faq.ru.md) · [Что изменилось в версии 0.1.8 для Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8)
+[Первый запуск](docs/user-guide/getting-started.ru.md) · [Частые вопросы](docs/user-guide/faq.ru.md) · [Что изменилось в версии 0.1.9 для Android](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.9)
 
 ## Что посмотреть
 
@@ -49,11 +49,11 @@ Android требует версию 8.0 или новее. Все пять APK �
 
 ## Android
 
-### Что изменилось в 0.1.8
+### Что изменилось в 0.1.9
 
-- Если при первом запуске база RuTor ещё загружается, Кинотор дождётся её готовности и покажет раздачи автоматически. Ответы других источников появляются сразу. Для первой загрузки базы нужен интернет.
-- Если другой TorrServer уже занимает порт, Кинотор запускает встроенный сервер на свободном порту. Удалять отдельное приложение не нужно.
-- Найденные раздачи остаются в списке, даже если поиск по другому названию фильма прервался. Посторонние записи из общей ленты EZTV отфильтровываются.
+- В «Настройках» откройте «Обслуживание» и нажмите «Проверить обновления». При запуске Кинотор сам проверяет наличие подходящего APK не чаще раза в сутки. Автоматическую проверку можно отключить. Установка остаётся ручной.
+- На главной странице телефона откройте «Все жанры» под обложкой. В разделе «Плеер и сеть» можно запустить или остановить TorrServer, настроить кэш и предзагрузку либо подключить свой сервер.
+- На Android TV боковое меню занимает меньше места. При возврате из карточки выделение остаётся на выбранном постере. Удерживайте стрелку влево или вправо, чтобы ускорить перемотку в плеере.
 
 ### Первый запуск
 
@@ -99,9 +99,9 @@ Android требует версию 8.0 или новее. Все пять APK �
 
 ## Проверка загрузки
 
-Все APK подписаны одним ключом Kinotor. Контрольные суммы SHA-256 для Android указаны [в описании релиза 0.1.8](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.8). Для Windows доступны [контрольные суммы 0.1.7](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt). Windows-сборки без цифровой подписи.
+Все APK подписаны одним ключом Kinotor. Контрольные суммы SHA-256 для Android указаны [в описании релиза 0.1.9](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.9). Для Windows доступны [контрольные суммы 0.1.7](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt). Windows-сборки без цифровой подписи.
 
-Отчёты VirusTotal в таблице относятся к файлам Windows 0.1.7. [Инструкция по проверке и архив отчётов 0.1.7](SECURITY.md). Для новых APK 0.1.8 отчёты пока не опубликованы.
+Отчёты VirusTotal в таблице относятся к файлам Windows 0.1.7. [Инструкция по проверке и архив отчётов 0.1.7](SECURITY.md). Для новых APK 0.1.9 отчёты пока не опубликованы.
 
 ## Обратная связь
 
