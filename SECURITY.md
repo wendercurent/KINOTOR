@@ -1,18 +1,22 @@
-# Проверка файлов Kinotor 0.1.7
+# Проверка файлов Kinotor 0.1.18
 
-Скачивайте программу из [официального релиза](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7). Для каждого EXE и APK указана отдельная сумма SHA-256. [Скачать полный список для проверки](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt).
+Скачивайте программу из [официального релиза](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.18). Для каждого EXE и APK указана отдельная сумма SHA-256. [Скачать полный список для проверки](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.18/SHA256SUMS.txt).
 
 ## Как сверить SHA-256
 
 В Windows откройте PowerShell в папке загрузки и укажите имя скачанного файла.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\Kinotor-Setup-0.1.7.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Kinotor-Setup-0.1.18.exe'
 ```
 
 Сравните все 64 символа со строкой своего файла. Регистр букв не важен. Если сумма отличается, не запускайте файл. Скачайте его заново из официального релиза.
 
-## Контрольные суммы и VirusTotal
+Для 0.1.18 отчёты VirusTotal пока не опубликованы. Файлы предыдущих выпусков имеют другие контрольные суммы.
+
+## Архив проверок 0.1.7
+
+[Релиз 0.1.7](https://github.com/wendercurent/KINOTOR/releases/tag/v0.1.7) · [Контрольные суммы 0.1.7](https://github.com/wendercurent/KINOTOR/releases/download/v0.1.7/SHA256SUMS.txt)
 
 | Файл | SHA-256 | VirusTotal |
 |---|---|---|
